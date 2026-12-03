@@ -1,0 +1,8 @@
+{
+  "clients": {
+    "iga-tool": {
+      "client_secret": "demo-hr-secret",
+      "scopes": ["employees:read"]
+    }
+  }
+}

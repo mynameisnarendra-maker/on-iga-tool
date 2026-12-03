@@ -1,0 +1,8 @@
+[
+  {"account_id": "acc-0001", "employee_id": "E001", "enabled": true, "groups": ["retail", "wiki"]},
+  {"account_id": "acc-0002", "employee_id": "E003", "enabled": true, "groups": ["retail", "wiki"]},
+  {"account_id": "acc-0003", "employee_id": "E004", "enabled": true, "groups": ["retail", "reporting"]},
+  {"account_id": "acc-0004", "employee_id": "E006", "enabled": false, "groups": ["finance"]},
+  {"account_id": "acc-0900", "employee_id": null, "enabled": true, "groups": ["reporting"]},
+  {"account_id": "acc-0901", "employee_id": "E999", "enabled": true, "groups": ["admin"]}
+]

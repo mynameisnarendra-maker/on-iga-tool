@@ -1,0 +1,13 @@
+{
+  "name": "hr_app",
+  "role": "source_of_truth",
+  "connection": {
+    "base_url": "http://127.0.0.1:8101",
+    "client_id": "iga-tool",
+    "client_secret_env": "IGA_HR_CLIENT_SECRET",
+    "scopes": ["employees:read"]
+  },
+  "schedules": [
+    {"task": "build-warehouse", "cron": "*/15 * * * *"}
+  ]
+}

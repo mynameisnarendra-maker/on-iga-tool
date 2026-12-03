@@ -1,0 +1,31 @@
+{
+  "name": "saas_app",
+  "role": "target",
+  "connection": {
+    "base_url": "http://127.0.0.1:8102",
+    "client_id": "iga-tool",
+    "client_secret_env": "IGA_SAAS_CLIENT_SECRET",
+    "scopes": ["users:read", "users:write", "groups:write"]
+  },
+  "schedules": [
+    {"task": "correlate", "cron": "5,20,35,50 * * * *"},
+    {"task": "reconcile", "cron": "0 * * * *", "apply": true}
+  ],
+  "correlation_rules": [
+    {
+      "name": "employee-id-exact",
+      "account_attribute": "employee_id",
+      "identity_attribute": "employee_id",
+      "match": "exact"
+    }
+  ],
+  "access_policies": {
+    "version": 1,
+    "managed_groups": ["finance", "retail"],
+    "department_groups": {
+      "Finance": ["finance"],
+      "Retail": ["retail"]
+    },
+    "separation_of_duties": [["finance", "retail"]]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "clients": {
+    "iga-tool": {
+      "client_secret": "demo-saas-secret",
+      "scopes": ["users:read", "users:write","groups:read", "groups:write"],
+      "constraints": {"groups": ["finance", "retail"]}
+    }
+  }
+}
