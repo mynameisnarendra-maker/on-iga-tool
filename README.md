@@ -1,5 +1,21 @@
 # IGA tool: HR App → IGA Tool → SaaS App
 
+## What this tool does
+
+When people join, change teams or leave a company, their access to apps should change too. Doing that by hand is slow, and mistakes can leave former employees with access.
+
+This tool compares HR records with the accounts in an app and corrects the differences:
+
+- **Someone joins:** they get an account with the access their department needs.
+- **Someone changes department:** their old access is removed and the new access is added.
+- **Someone leaves:** their account is disabled.
+
+By default, it only shows what it would change. It changes nothing until it is told to apply the plan. If the HR data contains errors, it stops without changing anyone's access. Every change is recorded.
+
+For a day-by-day example, see [IGA_IMPLEMENTATION.md](IGA_IMPLEMENTATION.md).
+
+## Technical overview
+
 An identity governance tool that keeps SaaS access in sync with HR records.
 
 - **IGA Tool**: a command-line tool. Its scheduled tasks build an identity warehouse from HR, correlate SaaS accounts to identities, and enforce version-controlled access policies.
